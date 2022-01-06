@@ -40,9 +40,11 @@
             <input style="height: 20px;margin: 2px 15px 0px 0px !important;width: 30px;display: initial;" type="checkbox" id="remember-me" placeholder="Remember Me">
             <label style="color:white;font-size: 20px;font-family: Arial;" for="remember-me">Remember me</label>
         </div>
+        <form action="C:\Users\chandradutt patel\Desktop\Practice\data structures\smartserv\selectfile2.html">
         <div class="loginLink">
             <button class="loginBtn">Login</button>
         </div>
+        </form>
         <div class="loginLink">
             <a href="javascript:void(0)" class="resetPassword">Forgot your password?</a>
             <a href="javascript:void(0)" class="signUp" style="display: none;">Register new company</a>
